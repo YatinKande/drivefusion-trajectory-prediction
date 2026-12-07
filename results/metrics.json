@@ -1,0 +1,44 @@
+{
+  "dataset": "synthetic",
+  "rows": 19200,
+  "tracks": 160,
+  "train_windows": 2520,
+  "test_windows": 840,
+  "train_tracks": 120,
+  "test_tracks": 40,
+  "history_seconds": 0.9,
+  "forecast_seconds": 1.0,
+  "models": {
+    "Constant velocity": {
+      "ade_m": 0.33262539290440696,
+      "fde_m": 0.7681605505398362,
+      "p95_fde_m": 1.5598048466503167
+    },
+    "Ridge regression": {
+      "ade_m": 0.04557190970818304,
+      "fde_m": 0.12241285489246949,
+      "p95_fde_m": 0.2260549449610837
+    },
+    "Random forest": {
+      "ade_m": 0.1505018910654774,
+      "fde_m": 0.32294022766859287,
+      "p95_fde_m": 0.9656935709892692
+    }
+  },
+  "lowest_test_ade_model": "Ridge regression",
+  "batch_prediction_ms_per_window": {
+    "Ridge regression": 0.0005456821428072631,
+    "Random forest": 0.027532669047656912
+  },
+  "environment": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5"
+  },
+  "synthetic_noise_filter": {
+    "noise_std_m_per_axis": 0.25,
+    "warmup_frames": 10,
+    "raw_position_rmse_m": 0.3490438072995237,
+    "filtered_position_rmse_m": 0.21874917685625125
+  }
+}
